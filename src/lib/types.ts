@@ -31,12 +31,14 @@ export type AccentColor =
   | "yellow";
 
 export type CharacterId =
-  | "boy-short"
+  | "boy-buzz"
   | "boy-curly"
-  | "boy-spiky"
-  | "girl-ponytail"
+  | "boy-glasses"
+  | "boy-mohawk"
   | "girl-pigtails"
-  | "girl-long";
+  | "girl-long-wavy"
+  | "girl-bob-clip"
+  | "girl-curly-puff";
 
 export interface AvatarConfig {
   color: AccentColor;

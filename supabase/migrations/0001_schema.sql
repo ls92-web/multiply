@@ -11,7 +11,10 @@ create table if not exists public.children (
   name text not null check (char_length(name) between 1 and 24),
   avatar_color text not null check (avatar_color in ('purple', 'blue', 'orange', 'pink', 'mint', 'yellow')),
   avatar_character text not null check (
-    avatar_character in ('boy-short', 'boy-curly', 'boy-spiky', 'girl-ponytail', 'girl-pigtails', 'girl-long')
+    avatar_character in (
+      'boy-buzz', 'boy-curly', 'boy-glasses', 'boy-mohawk',
+      'girl-pigtails', 'girl-long-wavy', 'girl-bob-clip', 'girl-curly-puff'
+    )
   ),
   -- Uploaded/captured profile photo as a data URL. Fine for a demo-scale
   -- project; a production deployment should move this to Supabase Storage

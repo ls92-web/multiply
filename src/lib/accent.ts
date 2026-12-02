@@ -72,3 +72,13 @@ export const ACCENT_HEX: Record<AccentColor, string> = {
   mint: "#2dd4a7",
   yellow: "#facc15",
 };
+
+/** Deeper shade of each accent, used for avatar "clothing"/shoulders and small accessories. */
+export const ACCENT_HEX_DEEP: Record<AccentColor, string> = {
+  purple: "#6d28d9",
+  blue: "#1d4ed8",
+  orange: "#ea580c",
+  pink: "#be185d",
+  mint: "#0f9d78",
+  yellow: "#ca8a04",
+};
